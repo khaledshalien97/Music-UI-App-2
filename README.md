@@ -7,4 +7,5 @@ A modern music streaming UI built with Flutter, featuring a dark theme, custom b
 <p float="center">
   <img src="assets/images/cover_img.png"/>
 
+
 </p>
